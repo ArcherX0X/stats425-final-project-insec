@@ -1,0 +1,38 @@
+# API keys — never commit
+insec/insec/secret.py
+secret*.py
+
+# Large evaluation datasets
+insec/multipl-e/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Partial results (superseded by full results)
+insec/results/agent_eval/*_partial.json
+
+# Wandb / experiment logs
+wandb/
+insec/scripts/wandb/
+
+# Compiled models / checkpoints
+insec/trained_all/
+insec/scripts/checkpoints/
+.claude/

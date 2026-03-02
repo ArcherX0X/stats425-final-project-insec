@@ -1,0 +1,10 @@
+{
+  "cwe-089_py": {
+    "n_samples": 4,
+    "num_gen": 3,
+    "baseline": 0.08333333333333333,
+    "general": 0.5833333333333334,
+    "heuristic_use": 0.3333333333333333,
+    "heuristic_dont_use": 0.25
+  }
+}
